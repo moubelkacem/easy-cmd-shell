@@ -1,6 +1,6 @@
-# Smart Dev Console – Third-party notices
+# EasyCmdShell – Third-party notices
 
-Smart Dev Console uses the following open-source components. Each is the property of its respective authors and is used under the license shown.
+EasyCmdShell uses the following open-source components. Each is the property of its respective authors and is used under the license shown.
 
 | Component | License | Source |
 |---|---|---|

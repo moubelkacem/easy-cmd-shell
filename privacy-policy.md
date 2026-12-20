@@ -1,8 +1,8 @@
-# Smart Dev Console – Privacy Policy
+# EasyCmdShell – Privacy Policy
 
 _Last updated: 7 December 2026_
 
-Smart Dev Console ("the app") is a desktop developer tool published by moubelkacem.dev ("we").
+EasyCmdShell ("the app") is a desktop developer tool published by moubelkacem.dev ("we").
 
 ## Data we collect
 
@@ -34,4 +34,4 @@ We will update this page if the app's handling of data changes. The date above s
 
 ## Contact
 
-Smart Dev Console is made by moubelkacem.dev. For questions about this policy, write to moubelkacem.dev@gmail.com.
+EasyCmdShell is made by moubelkacem.dev. For questions about this policy, write to moubelkacem.dev@gmail.com.
